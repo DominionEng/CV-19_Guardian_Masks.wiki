@@ -4,4 +4,10 @@ In response to shortages in NIOSH-approved PPE during the COVID-19 crisis, many 
 
 To assist individuals who may lack access to approved PPE such as N95 respirators and face shields, DEI is publishing the CV-19 Guardian Respirator Adaptor design here, along with instructions for making a converted mask using this adaptor.  For additional technical information, including filter efficacy testing results for commonly available materials that can be used to make filter inserts for this adaptor, refer to the attached PDF file.
 
-**Disclaimer:** Improvised devices of the type discussed herein are not NIOSH-approved and the user bears all liability associated with the use of such devices.  DEI is making this information available as a public service, but does not make any warranty, expressed or implied, that the use of the device described herein will protect a party from COVID-19 or any other airborne viruses.
+**Disclaimer:** _Improvised devices of the type discussed herein are not NIOSH-approved and the user bears all liability associated with the use of such devices.  DEI is making this information available as a public service, but does not make any warranty, expressed or implied, that the use of the device described herein will protect a party from COVID-19 or any other airborne viruses._
+
+**To assemble a converted respirator mask, you will need the following:**
+1. 3D printed adaptor (design file attached)
+1. Compatible snorkel mask
+1. Filter insert material
+1. Wide mouth lid (mason jar, or equivalent)
